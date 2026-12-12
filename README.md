@@ -10,7 +10,7 @@ An end-to-end machine-learning project that predicts which e-commerce customers 
 |---|---|
 | **Single Customer Audit** | Enter one customer's behaviour (or pick a preset) and get a churn probability gauge, a risk level, the top factors pushing the risk up or down, and a prioritised retention playbook. |
 | **Batch Risk Scoring** | Upload a CSV of customers, score everyone at once, filter by risk level, and download the full results or just the high-risk list. |
-| **Analytics & Model Specs** | ROC curve, confusion matrix, feature importance, churn rate by segment, and how the model was built. |
+| **Analytics & Model Specs** | Confusion matrix, feature importance, and how the model was built. |
 
 ## Results (7,500 held-out test customers)
 
