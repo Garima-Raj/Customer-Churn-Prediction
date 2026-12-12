@@ -1,0 +1,174 @@
+{
+  "medians": {
+    "Age": 38.0,
+    "Membership_Years": 2.5,
+    "Login_Frequency": 11.0,
+    "Session_Duration_Avg": 26.8,
+    "Pages_Per_Session": 8.4,
+    "Cart_Abandonment_Rate": 58.1,
+    "Wishlist_Items": 4.0,
+    "Total_Purchases": 12.0,
+    "Average_Order_Value": 113.05,
+    "Days_Since_Last_Purchase": 21.0,
+    "Discount_Usage_Rate": 40.2,
+    "Returns_Rate": 5.4,
+    "Email_Open_Rate": 19.7,
+    "Customer_Service_Calls": 5.0,
+    "Product_Reviews_Written": 2.0,
+    "Social_Media_Engagement_Score": 27.6,
+    "Mobile_App_Usage": 18.6,
+    "Payment_Method_Diversity": 2.0,
+    "Lifetime_Value": 1238.565,
+    "Credit_Balance": 1894.0
+  },
+  "bounds": {
+    "Age": [
+      18.0,
+      68.0
+    ],
+    "Membership_Years": [
+      0.17130781847927298,
+      10.0
+    ],
+    "Login_Frequency": [
+      0.0,
+      34.0
+    ],
+    "Session_Duration_Avg": [
+      4.6,
+      58.4
+    ],
+    "Pages_Per_Session": [
+      1.0,
+      19.3
+    ],
+    "Cart_Abandonment_Rate": [
+      12.2,
+      94.0
+    ],
+    "Wishlist_Items": [
+      0.0,
+      15.0
+    ],
+    "Total_Purchases": [
+      2.0,
+      35.1
+    ],
+    "Average_Order_Value": [
+      41.599650000000004,
+      271.9524499999987
+    ],
+    "Days_Since_Last_Purchase": [
+      0.0,
+      159.0
+    ],
+    "Discount_Usage_Rate": [
+      3.1,
+      98.58839999999996
+    ],
+    "Returns_Rate": [
+      0.2,
+      24.7875
+    ],
+    "Email_Open_Rate": [
+      0.0,
+      61.1114999999998
+    ],
+    "Customer_Service_Calls": [
+      0.0,
+      13.0
+    ],
+    "Product_Reviews_Written": [
+      0.0,
+      11.0
+    ],
+    "Social_Media_Engagement_Score": [
+      0.0,
+      88.5
+    ],
+    "Mobile_App_Usage": [
+      0.0,
+      45.6
+    ],
+    "Payment_Method_Diversity": [
+      1.0,
+      5.0
+    ],
+    "Lifetime_Value": [
+      156.7392,
+      5007.550199999994
+    ],
+    "Credit_Balance": [
+      0.0,
+      5377.029999999999
+    ]
+  },
+  "categories": {
+    "Gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "Country": [
+      "Australia",
+      "Canada",
+      "France",
+      "Germany",
+      "India",
+      "Japan",
+      "UK",
+      "USA"
+    ],
+    "Signup_Quarter": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ]
+  },
+  "columns": [
+    "Age",
+    "Membership_Years",
+    "Login_Frequency",
+    "Session_Duration_Avg",
+    "Pages_Per_Session",
+    "Cart_Abandonment_Rate",
+    "Wishlist_Items",
+    "Total_Purchases",
+    "Average_Order_Value",
+    "Days_Since_Last_Purchase",
+    "Discount_Usage_Rate",
+    "Returns_Rate",
+    "Email_Open_Rate",
+    "Customer_Service_Calls",
+    "Product_Reviews_Written",
+    "Social_Media_Engagement_Score",
+    "Mobile_App_Usage",
+    "Payment_Method_Diversity",
+    "Lifetime_Value",
+    "Credit_Balance",
+    "Recency_Score",
+    "Loyalty_Score",
+    "Discount_Sensitivity",
+    "Frustration_Score",
+    "Engagement_Score",
+    "Purchase_Frequency",
+    "Total_Spend",
+    "Missing_Fields",
+    "Country_Australia",
+    "Country_Canada",
+    "Country_France",
+    "Country_Germany",
+    "Country_India",
+    "Country_Japan",
+    "Country_UK",
+    "Country_USA",
+    "Gender_Female",
+    "Gender_Male",
+    "Gender_Other",
+    "Signup_Quarter_Q1",
+    "Signup_Quarter_Q2",
+    "Signup_Quarter_Q3",
+    "Signup_Quarter_Q4"
+  ]
+}

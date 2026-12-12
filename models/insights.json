@@ -1,0 +1,238 @@
+{
+  "by_discount_usage": [
+    {
+      "segment": "0-10%",
+      "churn_rate": 0.3561,
+      "customers": 2283
+    },
+    {
+      "segment": "10-20%",
+      "churn_rate": 0.3507,
+      "customers": 5571
+    },
+    {
+      "segment": "20-30%",
+      "churn_rate": 0.3614,
+      "customers": 7383
+    },
+    {
+      "segment": "30-40%",
+      "churn_rate": 0.2626,
+      "customers": 7856
+    },
+    {
+      "segment": "40-60%",
+      "churn_rate": 0.2574,
+      "customers": 13508
+    },
+    {
+      "segment": "60-100%",
+      "churn_rate": 0.2581,
+      "customers": 9899
+    }
+  ],
+  "by_lifetime_value": [
+    {
+      "segment": "<500",
+      "churn_rate": 0.5521,
+      "customers": 4992
+    },
+    {
+      "segment": "500-700",
+      "churn_rate": 0.3392,
+      "customers": 5053
+    },
+    {
+      "segment": "700-1k",
+      "churn_rate": 0.2409,
+      "customers": 8504
+    },
+    {
+      "segment": "1k-1.5k",
+      "churn_rate": 0.1703,
+      "customers": 12320
+    },
+    {
+      "segment": "1.5k-2k",
+      "churn_rate": 0.2001,
+      "customers": 8394
+    },
+    {
+      "segment": "2k-2.6k",
+      "churn_rate": 0.427,
+      "customers": 5503
+    },
+    {
+      "segment": "2.6k+",
+      "churn_rate": 0.3445,
+      "customers": 5234
+    }
+  ],
+  "by_age": [
+    {
+      "segment": "18-25",
+      "churn_rate": 0.4549,
+      "customers": 7511
+    },
+    {
+      "segment": "26-35",
+      "churn_rate": 0.2646,
+      "customers": 13049
+    },
+    {
+      "segment": "36-45",
+      "churn_rate": 0.2538,
+      "customers": 14857
+    },
+    {
+      "segment": "46-55",
+      "churn_rate": 0.2613,
+      "customers": 8834
+    },
+    {
+      "segment": "56-65",
+      "churn_rate": 0.2651,
+      "customers": 2746
+    },
+    {
+      "segment": "65+",
+      "churn_rate": 0.2664,
+      "customers": 458
+    }
+  ],
+  "by_country": [
+    {
+      "segment": "Australia",
+      "churn_rate": 0.2989,
+      "customers": 4061
+    },
+    {
+      "segment": "Canada",
+      "churn_rate": 0.2935,
+      "customers": 6023
+    },
+    {
+      "segment": "France",
+      "churn_rate": 0.2729,
+      "customers": 4013
+    },
+    {
+      "segment": "Germany",
+      "churn_rate": 0.2883,
+      "customers": 4925
+    },
+    {
+      "segment": "India",
+      "churn_rate": 0.2901,
+      "customers": 3512
+    },
+    {
+      "segment": "Japan",
+      "churn_rate": 0.2783,
+      "customers": 2548
+    },
+    {
+      "segment": "UK",
+      "churn_rate": 0.2879,
+      "customers": 7534
+    },
+    {
+      "segment": "USA",
+      "churn_rate": 0.2908,
+      "customers": 17384
+    }
+  ],
+  "by_gender": [
+    {
+      "segment": "Female",
+      "churn_rate": 0.2897,
+      "customers": 25116
+    },
+    {
+      "segment": "Male",
+      "churn_rate": 0.2873,
+      "customers": 23947
+    },
+    {
+      "segment": "Other",
+      "churn_rate": 0.3127,
+      "customers": 937
+    }
+  ],
+  "by_quarter": [
+    {
+      "segment": "Q1",
+      "churn_rate": 0.2932,
+      "customers": 12453
+    },
+    {
+      "segment": "Q2",
+      "churn_rate": 0.2967,
+      "customers": 12521
+    },
+    {
+      "segment": "Q3",
+      "churn_rate": 0.2843,
+      "customers": 12558
+    },
+    {
+      "segment": "Q4",
+      "churn_rate": 0.2818,
+      "customers": 12468
+    }
+  ],
+  "by_service_calls": [
+    {
+      "segment": "0-2",
+      "churn_rate": 0.1203,
+      "customers": 5455
+    },
+    {
+      "segment": "3-4",
+      "churn_rate": 0.1457,
+      "customers": 12303
+    },
+    {
+      "segment": "5-6",
+      "churn_rate": 0.2869,
+      "customers": 14219
+    },
+    {
+      "segment": "7-9",
+      "churn_rate": 0.4191,
+      "customers": 13604
+    },
+    {
+      "segment": "10+",
+      "churn_rate": 0.5081,
+      "customers": 4251
+    }
+  ],
+  "by_days_since_purchase": [
+    {
+      "segment": "0-7",
+      "churn_rate": 0.224,
+      "customers": 10174
+    },
+    {
+      "segment": "8-14",
+      "churn_rate": 0.246,
+      "customers": 7853
+    },
+    {
+      "segment": "15-30",
+      "churn_rate": 0.2722,
+      "customers": 12081
+    },
+    {
+      "segment": "31-60",
+      "churn_rate": 0.3205,
+      "customers": 10831
+    },
+    {
+      "segment": "60+",
+      "churn_rate": 0.4281,
+      "customers": 6061
+    }
+  ]
+}

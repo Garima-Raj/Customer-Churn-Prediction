@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+.env
+
+# big file, recreated by `python src/train.py`
+data/processed/*.csv

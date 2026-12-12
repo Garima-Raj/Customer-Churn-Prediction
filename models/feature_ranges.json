@@ -1,0 +1,102 @@
+{
+  "Age": {
+    "min": 18.0,
+    "median": 38.0,
+    "max": 68.0
+  },
+  "Membership_Years": {
+    "min": 0.1708140489938868,
+    "median": 2.5,
+    "max": 10.0
+  },
+  "Login_Frequency": {
+    "min": 0.0,
+    "median": 11.0,
+    "max": 34.0
+  },
+  "Session_Duration_Avg": {
+    "min": 4.6,
+    "median": 26.8,
+    "max": 58.3
+  },
+  "Pages_Per_Session": {
+    "min": 1.0,
+    "median": 8.4,
+    "max": 19.3
+  },
+  "Cart_Abandonment_Rate": {
+    "min": 11.9,
+    "median": 58.1,
+    "max": 94.0
+  },
+  "Wishlist_Items": {
+    "min": 0.0,
+    "median": 4.0,
+    "max": 15.0
+  },
+  "Total_Purchases": {
+    "min": 2.0,
+    "median": 12.0,
+    "max": 35.1
+  },
+  "Average_Order_Value": {
+    "min": 41.53,
+    "median": 112.97,
+    "max": 272.44005
+  },
+  "Days_Since_Last_Purchase": {
+    "min": 0.0,
+    "median": 21.0,
+    "max": 159.0
+  },
+  "Discount_Usage_Rate": {
+    "min": 3.2,
+    "median": 40.2,
+    "max": 98.76
+  },
+  "Returns_Rate": {
+    "min": 0.2,
+    "median": 5.4,
+    "max": 24.6
+  },
+  "Email_Open_Rate": {
+    "min": 0.0,
+    "median": 19.7,
+    "max": 61.164499999999684
+  },
+  "Customer_Service_Calls": {
+    "min": 0.0,
+    "median": 5.0,
+    "max": 13.0
+  },
+  "Product_Reviews_Written": {
+    "min": 0.0,
+    "median": 2.0,
+    "max": 11.0
+  },
+  "Social_Media_Engagement_Score": {
+    "min": 0.0,
+    "median": 27.6,
+    "max": 88.50049999999973
+  },
+  "Mobile_App_Usage": {
+    "min": 0.0,
+    "median": 18.6,
+    "max": 45.6
+  },
+  "Payment_Method_Diversity": {
+    "min": 1.0,
+    "median": 2.0,
+    "max": 5.0
+  },
+  "Lifetime_Value": {
+    "min": 153.43945,
+    "median": 1243.415,
+    "max": 4996.654199999987
+  },
+  "Credit_Balance": {
+    "min": 0.0,
+    "median": 1896.0,
+    "max": 5376.009999999995
+  }
+}
