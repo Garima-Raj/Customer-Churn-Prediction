@@ -2,7 +2,7 @@
 
 An end-to-end machine-learning project that predicts which e-commerce customers are about to leave, explains **why**, and recommends **what to do** about it. Delivered as an interactive Streamlit dashboard with a dark, SaaS-style UI.
 
-**Live app:** _add your Streamlit Cloud link here_
+**Live app:** [_add your Streamlit Cloud link here_](https://customer-churn-prediction-garrimaa.streamlit.app/)
 
 ## What it does
 
